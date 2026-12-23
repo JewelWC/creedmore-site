@@ -77,7 +77,7 @@ section { padding: clamp(48px, 7vw, 88px) 0; }
 .bubble { position: relative; width: 100%; max-width: 380px; aspect-ratio: 4 / 5; margin: 0 auto; }
 .bubble::before { content: ""; position: absolute; inset: 7% -7% -5% 9%; background: var(--terracotta); border-radius: 50%; }
 .bubble::after { content: ""; position: absolute; right: 2%; bottom: -9%; width: 22%; aspect-ratio: 1; background: var(--terracotta); clip-path: polygon(0 0, 100% 100%, 78% 0); }
-.bubble img { position: relative; width: 100%; height: 100%; object-fit: cover; object-position: 70% 40%; border-radius: 50%; }
+.bubble img { position: relative; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%; border-radius: 50%; }
 
 /* Four words band */
 .words { background: var(--charcoal); color: #fff; padding: clamp(34px, 5vw, 56px) 0; }
