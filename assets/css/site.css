@@ -78,6 +78,7 @@ section { padding: clamp(48px, 7vw, 88px) 0; }
 .bubble::before { content: ""; position: absolute; inset: 7% -7% -5% 9%; background: var(--terracotta); border-radius: 50%; }
 .bubble::after { content: ""; position: absolute; right: 2%; bottom: -9%; width: 22%; aspect-ratio: 1; background: var(--terracotta); clip-path: polygon(0 0, 100% 100%, 78% 0); }
 .bubble img { position: relative; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%; border-radius: 50%; }
+.bubble-speaking img { object-position: 60% 0%; }
 
 /* Four words band */
 .words { background: var(--charcoal); color: #fff; padding: clamp(34px, 5vw, 56px) 0; }
@@ -127,7 +128,7 @@ section { padding: clamp(48px, 7vw, 88px) 0; }
 .date { font-size: 0.85rem; color: var(--grey); letter-spacing: 0.04em; }
 
 /* About teaser */
-.about-grid { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); gap: clamp(28px, 5vw, 64px); align-items: center; }
+.about-grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: clamp(28px, 5vw, 64px); align-items: center; }
 .about-grid img, .framed { border-bottom: 6px solid var(--terracotta); }
 .principle { font-family: var(--display); font-size: 1.3rem; font-style: italic; border-left: 4px solid var(--terracotta); padding-left: 16px; }
 
@@ -181,7 +182,7 @@ section { padding: clamp(48px, 7vw, 88px) 0; }
   .steps, .words ol { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .bubble { max-width: 300px; order: -1; margin-left: 0; }
   .hero-media { order: -1; }
-  .about-grid img { max-width: 340px; }
+  .about-grid img { max-width: 100%; }
 }
 @media (max-width: 560px) {
   .cols-2, .facts, .steps { grid-template-columns: minmax(0, 1fr); }
