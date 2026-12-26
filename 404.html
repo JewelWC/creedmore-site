@@ -8,12 +8,13 @@
 <script>
 /* Old links used capitals (/Services/). If someone types lower case, send them to the right page. */
 (function () {
-  var known = ['/Services/', '/About/', '/Recommendations/'];
+  var known = ['/Services/', '/About/', '/Recommendations/', '/chats/'];
   var want = location.pathname.replace(/\/?$/, '/').toLowerCase();
   for (var i = 0; i < known.length; i++) {
     if (known[i].toLowerCase() === want && known[i] !== location.pathname) { location.replace(known[i]); return; }
   }
-  if (want.indexOf('/blog/') === 0 || want === '/writing/') location.replace('/');
+  if (want.indexOf('/chats/') === 0 && want !== location.pathname) { location.replace(want); return; }
+  if (want.indexOf('/blog/') === 0 || want === '/writing/') location.replace('/chats/');
 })();
 </script>
 </head><body>
@@ -21,6 +22,6 @@
 <main><section><div class="wrap stack">
 <p class="eyebrow">Page not found</p>
 <h1>That page isn't here</h1>
-<p class="lead">It may have moved when the site was rebuilt. Try the <a href="/">home page</a>, <a href="/Services/">Services</a> or <a href="/About/">About</a>.</p>
+<p class="lead">It may have moved when the site was rebuilt. Try the <a href="/">home page</a>, <a href="/Services/">Services</a> <a href="/About/">About</a> or <a href="/chats/">Creedmore Chats</a>.</p>
 </div></section></main>
 </body></html>
