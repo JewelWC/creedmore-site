@@ -44,7 +44,7 @@
   .tile:hover h2 a, .tile:hover h3 a { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.16em; }
 }
 @media (min-width: 861px) {
-  .tile.lead { grid-column: 1 / -1; flex-direction: row; }
+  .tile.lead { grid-column: 1 / -1; max-width: none; flex-direction: row; }
   .tile.lead .tile-art { width: 56%; aspect-ratio: auto; min-height: 430px; }
   .tile.lead .tile-text { padding: clamp(26px, 3.4vw, 46px); justify-content: center; gap: 1rem; }
   .tile.lead h2 { font-size: clamp(2.2rem, 4.2vw, 3.5rem); line-height: 1.05; }
@@ -58,7 +58,7 @@
   .wall.filtered .tile.wide .tile-art { width: auto; aspect-ratio: 4 / 3; min-height: 0; }
   .wall.filtered .tile.wide .meta { margin-top: auto; }
 }
-@media (max-width: 860px) { .wall { grid-template-columns: repeat(2, minmax(0, 1fr)); } .tile.lead { grid-column: 1 / -1; } .tile.lead h2 { font-size: 2.1rem; } }
+@media (max-width: 860px) { .wall { grid-template-columns: repeat(2, minmax(0, 1fr)); } .tile.lead { grid-column: 1 / -1; max-width: none; } .tile.lead h2 { font-size: 2.1rem; } }
 @media (max-width: 600px) { .wall { grid-template-columns: minmax(0, 1fr); } .chats-wall:not(.more-chats) .tile-art { aspect-ratio: 3 / 2; } .chip { padding: 10px 14px; } .more-chats .tile .hook { display: none; } }
 .all-chats { margin-top: 1.8rem; }
 
